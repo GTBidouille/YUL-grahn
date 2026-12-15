@@ -110,7 +110,7 @@ Vous pourrez trouver quelques datasheets dans le repertoire .... datasheets
 - **TP8/TP9** : pastilles UART dans la même rangée.
 
 
-Rendus et schéma : [rendu dessus](hardware/render_top.png) · [rendu dessous](hardware/render_bottom.png) · [schéma](hardware/sapin-sch.png) · [schéma PDF](hardware/sapin-sch.pdf).
+Rendus : [rendu dessus](hardware/render_top.png) · [rendu dessous](hardware/render_bottom.png).
 
 <p>
   <img src="hardware/render_top.png" alt="Rendu 3D du PCB, dessus" width="48%">
