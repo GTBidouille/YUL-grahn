@@ -161,26 +161,28 @@ Debug : [ debug de la WS2812 2×2 à l'analyseur logique](docs/montage/debug_ws2
 
 ## Montage
 
-> Toutes les photos sont dans [`docs/montage/`](docs/montage/).
+> Toutes les photos sont dans [`docs/montage/`](docs/montage/). Cliquez sur une vignette pour ouvrir la photo en grand.
 
-1. **PCB nu** — [`pcb_sur_support_stencil.webp`](docs/montage/pcb_sur_support_stencil.webp)
-2. **Mise en place du stencil** — [`stencil_avec_pate_placee.webp`](docs/montage/stencil_avec_pate_placee.webp)
-3. **Pose de la pâte de soudure** — [`stencil_avec_pate.webp`](docs/montage/stencil_avec_pate.webp)
-4. **PCB avec la pâte** — [`pcb_pate.webp`](docs/montage/pcb_pate.webp) · [le lot](docs/montage/pcb_avec_pate.webp)
-5. **Pose des composants** — [`pcb_soude.webp`](docs/montage/pcb_soude.webp)
-6. **Chauffage sur la petite plaque** — [`pcb_soude.webp`](docs/montage/pcb_soude.webp) *(résultat après refusion)*
-7. **Et voilà un lot !** — [`pcb_monte.webp`](docs/montage/pcb_monte.webp)
-8. **Soudure des fils sur les rubans de LEDs** — [`ruban.webp`](docs/montage/ruban.webp)
-9. **Collage du ruban sur le mât intérieur** — [`tube_ruban.webp`](docs/montage/tube_ruban.webp)
-10. **24 fibres dans le concentrateur** + un peu de gaine thermorétractable pour les tenir — [`fibre.webp`](docs/montage/fibre.webp) · [`fibre_avec_guide_fibre.webp`](docs/montage/fibre_avec_guide_fibre.webp)
-11. **Mise en place des fibres dans le mât**, puis **coupe du haut** pour pouvoir loger l'étoile — [`fibre_avec_guide_fibre.webp`](docs/montage/fibre_avec_guide_fibre.webp)
-12. **Collage du mât sur le PCB** en respectant le sens (méplat / repère) — [`montage_mat_pcb.webp`](docs/montage/montage_mat_pcb.webp)
-13. **Soudure des fils du ruban** sur les pistes du PCB — [`montage_mat_pcb.webp`](docs/montage/montage_mat_pcb.webp)
-14. **Mise en place du cône** sur le PCB, plat du mât en face du plat du cône — [`IMG_20261215_001206_673.webp`](docs/montage/IMG_20261215_001206_673.webp)
-15. **3 vis M2** par le dessous — [`hardware/render_bottom.png`](hardware/render_bottom.png) *(rendu du dessous)*
-16. **Étoile** : passer les fibres dans le tube dédié, un peu de colle chaude — [`IMG_20261215_092024_828.webp`](docs/montage/IMG_20261215_092024_828.webp)
+| Aperçu | Étape |
+|---|---|
+| <a href="docs/montage/pcb_sur_support_stencil.webp"><img src="docs/montage/thumbs/01_pcb_nu.webp" width="200" alt="PCB nu"></a> | **1. PCB nu** |
+| <a href="docs/montage/stencil_avec_pate_placee.webp"><img src="docs/montage/thumbs/02_stencil.webp" width="200" alt="Mise en place du stencil"></a> | **2. Mise en place du stencil** |
+| <a href="docs/montage/stencil_avec_pate.webp"><img src="docs/montage/thumbs/03_pate.webp" width="200" alt="Pose de la pâte de soudure"></a> | **3. Pose de la pâte de soudure** |
+| <a href="docs/montage/pcb_pate.webp"><img src="docs/montage/thumbs/04_pcb_pate.webp" width="200" alt="PCB avec la pâte"></a> | **4. PCB avec la pâte** · [le lot](docs/montage/pcb_avec_pate.webp) |
+| <a href="docs/montage/pcb_soude.webp"><img src="docs/montage/thumbs/05_composants.webp" width="200" alt="Pose des composants"></a> | **5. Pose des composants** |
+| <a href="docs/montage/pcb_soude.webp"><img src="docs/montage/thumbs/06_refusion.webp" width="200" alt="Chauffage sur la petite plaque"></a> | **6. Chauffage sur la petite plaque** *(résultat après refusion)* |
+| <a href="docs/montage/pcb_monte.webp"><img src="docs/montage/thumbs/07_lot.webp" width="200" alt="Et voilà un lot !"></a> | **7. Et voilà un lot !** |
+| <a href="docs/montage/ruban.webp"><img src="docs/montage/thumbs/08_fils_ruban.webp" width="200" alt="Soudure des fils sur les rubans de LEDs"></a> | **8. Soudure des fils sur les rubans de LEDs** |
+| <a href="docs/montage/tube_ruban.webp"><img src="docs/montage/thumbs/09_ruban_mat.webp" width="200" alt="Collage du ruban sur le mât intérieur"></a> | **9. Collage du ruban sur le mât intérieur** |
+| <a href="docs/montage/fibre.webp"><img src="docs/montage/thumbs/10_fibres.webp" width="200" alt="24 fibres dans le concentrateur"></a> | **10. 24 fibres dans le concentrateur** + un peu de gaine thermorétractable pour les tenir · [guide](docs/montage/fibre_avec_guide_fibre.webp) |
+| <a href="docs/montage/fibre_avec_guide_fibre.webp"><img src="docs/montage/thumbs/11_fibres_mat.webp" width="200" alt="Mise en place des fibres dans le mât"></a> | **11. Mise en place des fibres dans le mât**, puis **coupe du haut** pour pouvoir loger l'étoile |
+| <a href="docs/montage/montage_mat_pcb.webp"><img src="docs/montage/thumbs/12_mat_pcb.webp" width="200" alt="Collage du mât sur le PCB"></a> | **12. Collage du mât sur le PCB** en respectant le sens (méplat / repère) |
+| <a href="docs/montage/montage_mat_pcb.webp"><img src="docs/montage/thumbs/13_soudure_ruban.webp" width="200" alt="Soudure des fils du ruban"></a> | **13. Soudure des fils du ruban** sur les pistes du PCB |
+| <a href="docs/montage/IMG_20261215_001206_673.webp"><img src="docs/montage/thumbs/14_cone_pcb.webp" width="200" alt="Mise en place du cône"></a> | **14. Mise en place du cône** sur le PCB, plat du mât en face du plat du cône |
+| <a href="hardware/render_bottom.png"><img src="docs/montage/thumbs/15_vis.webp" width="200" alt="3 vis M2 par le dessous"></a> | **15. 3 vis M2** par le dessous *(rendu du dessous)* |
+| <a href="docs/montage/IMG_20261215_092024_828.webp"><img src="docs/montage/thumbs/16_etoile.webp" width="200" alt="Étoile"></a> | **16. Étoile** : passer les fibres dans le tube dédié, un peu de colle chaude |
 
-> Astuce : le ruban se soude sur **TP5–TP7** (VLED / DATA / GND). 
+> Astuce : le ruban se soude sur **TP5–TP7** (VLED / DATA / GND).
 
 ### Galerie
 
