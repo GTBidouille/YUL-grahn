@@ -110,9 +110,14 @@ Vous pourrez trouver quelques datasheets dans le repertoire .... datasheets
 - **TP8/TP9** : pastilles UART dans la même rangée.
 
 
-[`hardware/render_top.png`](hardware/render_top.png), [`hardware/render_bottom.png`](hardware/render_bottom.png), [`hardware/sapin-sch.png`](hardware/sapin-sch.png), [`hardware/sapin-sch.pdf`](hardware/sapin-sch.pdf).
+Rendus et schéma : [rendu dessus](hardware/render_top.png) · [rendu dessous](hardware/render_bottom.png) · [schéma](hardware/sapin-sch.png) · [schéma PDF](hardware/sapin-sch.pdf).
 
-Détails complets (BOM, gerbers, netlist) : [`hardware/README.md`](hardware/README.md). A venir
+<p>
+  <img src="hardware/render_top.png" alt="Rendu 3D du PCB, dessus" width="48%">
+  <img src="hardware/render_bottom.png" alt="Rendu 3D du PCB, dessous" width="48%">
+</p>
+
+Détails et fichiers : [`hardware/README.md`](hardware/README.md).
 
 Debug : [ debug de la WS2812 2×2 à l'analyseur logique](docs/montage/debug_ws2812_20x20.webp) · [liaison série UART](docs/montage/communication_serie.webp).
 
