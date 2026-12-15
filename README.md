@@ -14,7 +14,7 @@ Un sapin de Noël imprimé en 3D, électronique, lumineux, avec un RTC, une lith
 
 ![Sapin de Noël assemblé](docs/montage/IMG_20261215_092024_828.webp)
 
-> **Dépôt en cours de construction** — Pour l'instant, ce dépôt contient le README ( l'histoire, quelques infos/indices et galère) , les datasheets et les photos. Le PCB, le firmware et les modèles 3D seront ajoutés prochainement.
+> **Dépôt en cours de construction** : Pour l'instant, ce dépôt contient le README ( l'histoire, quelques infos/indices et galère) , les datasheets et les photos. Le PCB, le firmware et les modèles 3D seront ajoutés prochainement.
 
 ---
 
@@ -234,8 +234,8 @@ Je vais mettre un petit CTFd pour mettre les réponses: **<http://ec2-16-171-15-
 - **Les PCB ont mis presque un mois à arriver** : la production a donc été réalisée sur ce qui devait être le proto. En voyant le délai, je suis passé de **5 à 50 pièces**.
 - **L'étoile** : j'avais prévu une étoile avec une queue qui touchait la LED adressable, en pensant naïvement que la lumière remonterait jusqu'à l'étoile. J'ai donc refait des étoiles plus courtes et creuses, et ajouté une série de **fibres optiques**.
 - **Les fibres** : les câbles d'origine faisaient 12 fibres. Avec les enveloppes, on ne pouvait en mettre que 3 au maximum, pas assez. J'ai donc « dénudé » les fibres pour en mettre environ **24**, sur **10 à 15 cm** : 24 fibres × 50 (le maximum à tirer).
-- **Coller la base du tube** : pas sûr que ce soit une bonne idée. Cela déborde un peu, et si ça bouge, ça peut arracher la **LED 2×2** soudée sur le PCB — et donc perdre aussi les LEDs du ruban.
-- **Les piles** : j'avais fait le calcul de consommation mais j'ai oublié un point — les **WS2812B consomment aussi quand elles sont éteintes** (et c'est logique). L'autonomie pourrait donc ne pas dépasser **deux semaines**.
+- **Coller la base du tube** : pas sûr que ce soit une bonne idée. Cela déborde un peu, et si ça bouge, ça peut arracher la **LED 2×2** soudée sur le PCB et donc perdre aussi les LEDs du ruban.
+- **Les piles** : j'avais fait le calcul de consommation mais j'ai oublié un point :  les **WS2812B consomment aussi quand elles sont éteintes** (et c'est logique). L'autonomie pourrait donc ne pas dépasser **deux semaines**.
 
 
 Have fun !
