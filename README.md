@@ -75,7 +75,7 @@ Détails : [`mast_creux_README.md`](mast_creux_README.md).
 - **24 fibres optiques** regroupées dans un concentrateur au-dessus de la LED D8.
 - Les fibres sont **dénudées** puis regroupées avec un peu de gaine thermorétractable.
 
-[`star_fiber_apercu.png`](star_fiber_apercu.png), [`star_fiber_coupe.png`](star_fiber_coupe.png), [`fiber_collector_montage.png`](fiber_collector_montage.png).
+[`star_fiber_apercu.png`](star_fiber_apercu.png), [`star_fiber_coupe.png`](star_fiber_coupe.png).
 
 ---
 
