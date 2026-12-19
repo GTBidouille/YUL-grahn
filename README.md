@@ -241,6 +241,7 @@ Je vais mettre un petit CTFd pour mettre les réponses: **<http://ec2-16-171-15-
 - **Les fibres** : les câbles d'origine faisaient 12 fibres. Avec les enveloppes, on ne pouvait en mettre que 3 au maximum, pas assez. J'ai donc « dénudé » les fibres pour en mettre environ **24**, sur **10 à 15 cm** : 24 fibres × 50 (le maximum à tirer).
 - **Coller la base du tube** : pas sûr que ce soit une bonne idée. Cela déborde un peu, et si ça bouge, ça peut arracher la **LED 2×2** soudée sur le PCB et donc perdre aussi les LEDs du ruban.
 - **Les piles** : j'avais fait le calcul de consommation mais j'ai oublié un point :  les **WS2812B consomment aussi quand elles sont éteintes** (et c'est logique). L'autonomie pourrait donc ne pas dépasser **deux semaines**.
+- **la battterie pour RTC** : j'avais mis un support pour une pile bouton mais je ne sais pas pourquoi l'empreinte PCB n'est pas bonne.... du coup j'ai du mettre des piles boutons que l'on met pour les cartouches de console. Bien sur la taille n'est pas tout à fait la même et j'ai plié un peu les pattes. c'est vraiment de la bidouille....
 
 
 Have fun !
